@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Navigation Demo - Smooth Scrolling & Hover Effects</title>
+    <meta name="description" content="Experience beautiful interactive navigation with smooth scroll effects, elegant hover animations, and responsive design. Modern glassmorphism styling with gradient accents.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <h1 class="gradient-text">SKILLCRAFT</h1>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="nav-links">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About Us</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#contact" class="nav-link">Contact Us</a>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="nav-cta">
+                    <button class="btn-primary">Get Started</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#home" class="mobile-link">Home</a>
+                <a href="#about" class="mobile-link">About Us</a>
+                <a href="#services" class="mobile-link">Services</a>
+                <a href="#contact" class="mobile-link">Contact Us</a>
+                <button class="btn-primary mobile-cta">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Beautiful <span class="gradient-text">Interactive</span><br>
+                Navigation Menu
+            </h1>
+            <p class="hero-subtitle">
+                Experience smooth scroll effects, elegant hover animations, and responsive design
+                that adapts beautifully to any device.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn-primary">Explore Features</button>
+                <button class="btn-outline">View Demo</button>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="arrow-down">↓</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="content-section">
+        <div class="container">
+            <h2 class="section-title gradient-text">About Us</h2>
+            <p class="section-text">
+                We create beautiful, interactive web experiences with modern design principles.
+                Our navigation systems are crafted with attention to detail and user experience.
+            </p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Smooth Animations</h3>
+                    <p>Elegant transitions and hover effects that delight users.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Responsive Design</h3>
+                    <p>Perfect adaptation to all screen sizes and devices.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Modern Styling</h3>
+                    <p>Glassmorphism and gradient effects for contemporary look.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="content-section">
+        <div class="container">
+            <h2 class="section-title gradient-text">Our Services</h2>
+            <p class="section-text">
+                We offer comprehensive web development solutions with focus on user experience and modern design.
+            </p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Web Development</h3>
+                    <p>Custom websites and web applications built with modern technologies.</p>
+                </div>
+                <div class="service-card">
+                    <h3>UI/UX Design</h3>
+                    <p>Beautiful, user-friendly interfaces that convert visitors into customers.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Performance Optimization</h3>
+                    <p>Fast-loading websites optimized for search engines and user experience.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Mobile Development</h3>
+                    <p>Responsive designs that work perfectly on all devices and screen sizes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="content-section">
+        <div class="container">
+            <h2 class="section-title gradient-text">Contact Us</h2>
+            <p class="section-text">
+                Ready to start your project? Get in touch with us today for a free consultation.
+            </p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>sejalbnsl032@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <p>+91 7050849115</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Address</h3>
+                        <p>xyz street,sector 20,Chandigarh</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
